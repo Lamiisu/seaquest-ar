@@ -1,0 +1,10 @@
+# Marker versi bergaya buku. Pecahan lebar halaman (A4 landscape 29,7 cm).
+02_ikan_badut=0.5051
+03_ikan_kakatua=0.5051
+04_ikan_kupu_kupu=0.5051
+05_penyu_hijau=0.5051
+06_bintang_laut=0.5051
+07_gurita=0.5051
+08_kuda_laut=0.4040
+09_anemon_laut=0.5051
+10_kerang_raksasa=0.5051

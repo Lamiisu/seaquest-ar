@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9c27d795d43d6a240bcea86b9af32403, type: 3}
+  m_Name: AnimalDatabase
+  m_EditorClassIdentifier: 
+  animals:
+  - {fileID: 11400000, guid: 525501a088a630b468d1b17fa26614ea, type: 2}
+  - {fileID: 11400000, guid: 4cf75baac7cd1af4ba04165fa7d816a1, type: 2}
+  - {fileID: 11400000, guid: fe83f0584f99ad7409f16aae601facac, type: 2}
+  - {fileID: 11400000, guid: 1f4543af5f781c2408cff8375e9ddac7, type: 2}
+  - {fileID: 11400000, guid: e1c5dc01ab3ce864ba6142a17f41d7c6, type: 2}
+  - {fileID: 11400000, guid: 34601a5c7d6578549acbbb6131974164, type: 2}
+  - {fileID: 11400000, guid: ecde581c524fea144abb9a9df58e097f, type: 2}
+  - {fileID: 11400000, guid: 05f3d91f98a373e47b3eb21919bcbdcd, type: 2}
+  - {fileID: 11400000, guid: e4bcbe8dcdeb98b4f9045d19d3c8df11, type: 2}

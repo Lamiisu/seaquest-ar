@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="10_kerang_raksasa" size="0.150000 0.112500" />
+    <ImageTarget name="09_anemon_laut" size="0.150000 0.112500" />
+    <ImageTarget name="08_kuda_laut" size="0.120000 0.137500" />
+    <ImageTarget name="07_gurita" size="0.150000 0.112500" />
+    <ImageTarget name="06_bintang_laut" size="0.150000 0.112500" />
+    <ImageTarget name="05_penyu_hijau" size="0.150000 0.112500" />
+    <ImageTarget name="04_ikan_kupu_kupu" size="0.150000 0.112500" />
+    <ImageTarget name="03_ikan_kakatua" size="0.150000 0.112500" />
+    <ImageTarget name="02_ikan_badut" size="0.150000 0.112500" />
+  </Tracking>
+</QCARConfig>

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: faf48eed3f013314a8c367a82490d159, type: 3}
+  m_Name: 06_bintang_laut
+  m_EditorClassIdentifier: 
+  id: bintang_laut
+  referenceImageName: 06_bintang_laut
+  displayName: Bintang Laut
+  latinName: Kelas Asteroidea
+  markerTexture: {fileID: 2800000, guid: b2e30d28741384f4d8d995b4f7ee3706, type: 3}
+  markerWidth: 0.1500147
+  funFact: Bintang laut nggak punya otak maupun darah, dan bisa menumbuhkan kembali
+    lengannya yang putus!
+  prefab: {fileID: 3932456673818375814, guid: 96b6fbde4096b144f84c52536c4497c2, type: 3}
+  modelScale: 0.08
+  modelRotation: {x: 0, y: 0, z: 0}
+  placeholderColor: {r: 0.95686275, g: 0.45490196, b: 0.23137255, a: 1}
